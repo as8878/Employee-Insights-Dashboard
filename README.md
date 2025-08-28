@@ -18,8 +18,6 @@ The **Employee Insights Dashboard** is a fully interactive Power BI solution bui
 ## 🖼️ Dashboard Preview
 
 > <img width="1487" height="852" alt="powerBI Report" src="https://github.com/user-attachments/assets/35215e5f-7e3d-46c0-b407-197bf285cadc" />
-  
-> Add a preview image to help users understand what to expect from the dashboard.
 
 ---
 
